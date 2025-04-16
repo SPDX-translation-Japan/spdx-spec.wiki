@@ -31,7 +31,7 @@
 - 作業場所と分担  
   - 翻訳作業の分担を決めてから着手する。分担表のひな形を作成する。  
     ★★★➡[作業分担の相談 - Slack](https://openchain-japanwg.slack.com/docs/TDD41N1DL/F08NDQ545EX)  
-    ★★★➡[作業分担 - このWiki]()  
+    ★★★➡[作業分担 - このWiki](https://github.com/SPDX-translation-Japan/spdx-spec/wiki/%E4%BD%9C%E6%A5%AD%E5%88%86%E6%8B%85)  
   - 作業場所(PR先)  
     https://github.com/SPDX-translation-Japan/spdx-spec/tree/support/3.0_japan  
   - 協力してくれる人を募る【ToDo：宣伝する：渡邊】  
